@@ -11,7 +11,8 @@
 <p align="center">
   <a href="https://ivory.cafe"><strong>ivory.cafe</strong></a> ·
   <a href="https://ivory.cafe/projects"><strong>Projects</strong></a> ·
-  <a href="https://ivory.cafe/resume"><strong>Resume</strong></a> ·
+  <a href="https://ivory.cafe/resume"><strong>Resume (ZH)</strong></a> ·
+  <a href="https://ivory.cafe/resume-en"><strong>Resume (EN)</strong></a> ·
   <a href="https://r0dump.com"><strong>r0dump.com</strong></a> ·
   <a href="mailto:contact@ivory.cafe"><strong>contact@ivory.cafe</strong></a>
 </p>
@@ -28,12 +29,11 @@
 
 ### Overview
 
-Reverse & systems engineer focused on **Android Runtime (`ART` / `DEX` / `JNI`)**, **low-level hooking** (`PTE` page-table switching, `Zygisk`, `LSPlant`, `Xposed`, `Frida`), **protocol / `JSVMP` reconstruction**, and **AI-augmented engineering workflows** built around context architecture, deterministic boundaries, and closed-loop verification.
+Mobile security, reverse engineering & Rust/C++ systems engineer focused on **Android ARM64 binary emulation (`runidbg`)**, **Android Runtime (`ART` / `DEX` / `JNI`)**, **low-level stealth hooking** (`PTE` page-table switching, `Zygisk`, `LSPlant`, `Xposed`), **protocol / `JSVMP` / `OLLVM` deobfuscation**, and **AI-augmented reversing toolchains** (`MCP`).
 
 - **Security Instruction** — Security & Reverse Engineering Lecturer at **Kanxue Academy (Pediy)** *(2026–Present)*
-- **Industry Practice** — Reverse & Data Systems Engineer *(2025–Present)*: mobile RPC/`Xposed` collection pipelines, `Unicorn` parameter emulation, and Web `JSVMP` algorithm recovery (`x-gnarly`)
+- **Industry Practice** — Reverse & Protocol Security Engineer *(2025–Present)*: mobile native signing & `Xposed` RPC pipelines, `Unicorn` emulation, and Web `JSVMP` algorithm recovery (`x-gnarly`)
 - **Independent Study & R&D** — Systems coursework for **CAS** graduate CS preparation & independent reverse engineering *(2023–2025: `URW` binary diffing & hook PoC, Godot 3 → 4 engine migration, security write-ups)*
-- **Vulnerability Research** — Independent Security Contributor @ **TSRC** *(Apr 2022 Single-Vuln Leaderboard #26 — critical authentication bypass in core Tencent service)*
 - **Academic Background** — B.S. in **Mathematical Statistics** *(Pilot Program)*, School of Economics, **Xiamen University** *(2018–2023)*
 
 ---
@@ -41,6 +41,9 @@ Reverse & systems engineer focused on **Android Runtime (`ART` / `DEX` / `JNI`)*
 ### Selected Projects & Research
 
 #### Android Runtime, Kernel & Security
+
+- **[runidbg](https://github.com/tiwe0/runidbg)** · [Technical Note](https://ivory.cafe/posts/libcas-runidbg-ai-trace-reversing)  
+  Pure-Rust Android ARM64 `.so` emulator, `runidbg-zygisk` (1.3 MB) on-device 1:1 zero-copy hybrid tracer, taint lifter & time-travel debugger — featuring 4 backends (`Unicorn 2.1` / `Dynarmic JIT` / `KVM` / `HVF`, up to `480×` speedup), `17.03M insns/s` `.rtrace`, zero-dep `good64` ARM64 assembler, NEON/AES → self-verified pseudo-C & SMT-LIB2 decompiler, 41-tool MCP server, and open-source TikTok MSSDK Four-Gods simulation.
 
 - **[r0dump](https://github.com/tiwe0/r0dump)** · [r0dump.com](https://r0dump.com) · [Technical Note](https://ivory.cafe/posts/r0dump-fart-to-android-16)  
   Active-invocation ART method recovery & DEX unpacking system ported to **Android 16 / LineageOS 23.2** — covering classloader chain capture, in-memory DEX reconstruction, automated diagnostics, and `R0dump Manager`.
