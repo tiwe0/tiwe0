@@ -42,8 +42,8 @@ Mobile security, reverse engineering & Rust/C++ systems engineer focused on **An
 
 #### Android Runtime, Kernel & Security
 
-- **[runidbg](https://github.com/tiwe0/runidbg)** · [Technical Note](https://ivory.cafe/posts/libcas-runidbg-ai-trace-reversing)  
-  Pure-Rust Android ARM64 `.so` emulator, `runidbg-zygisk` (1.3 MB) on-device 1:1 zero-copy hybrid tracer, taint lifter & time-travel debugger — featuring 4 backends (`Unicorn 2.1` / `Dynarmic JIT` / `KVM` / `HVF`, up to `480×` speedup), `17.03M insns/s` `.rtrace`, zero-dep `good64` ARM64 assembler, NEON/AES → self-verified pseudo-C & SMT-LIB2 decompiler, 41-tool MCP server, and open-source TikTok MSSDK Four-Gods simulation.
+- **[runidbg](https://github.com/tiwe0/runidbg)** · [VMP & 4-Gods Write-Up](https://ivory.cafe/posts/arm64-vmp-trace-analysis-oecsec-metasec) · [Anti-Fraud SDK Write-Up](https://ivory.cafe/posts/libcas-runidbg-ai-trace-reversing)  
+  Pure-Rust Android ARM64 `.so` emulator, `runidbg-zygisk` on-device Unicorn/QBDI dual-backend hybrid tracer, distributed VMP lifter (`vm --merge-by-bcmem`), cross-trace verified decompiler (`decompile --verify-trace`), multi-trace protocol differ (`batch-diff`), and time-travel debugger — up to `480×` KVM/HVF speedup, `17.03M insns/s` `.rtrace`, 41-tool MCP server, and open-source TikTok Four-Gods simulation.
 
 - **[r0dump](https://github.com/tiwe0/r0dump)** · [r0dump.com](https://r0dump.com) · [Technical Note](https://ivory.cafe/posts/r0dump-fart-to-android-16)  
   Active-invocation ART method recovery & DEX unpacking system ported to **Android 16 / LineageOS 23.2** — covering classloader chain capture, in-memory DEX reconstruction, automated diagnostics, and `R0dump Manager`.
