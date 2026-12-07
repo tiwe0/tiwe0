@@ -32,8 +32,8 @@
 Mobile security, reverse engineering & Rust/C++ systems engineer focused on **Android ARM64 binary emulation (`runidbg`)**, **Android Runtime (`ART` / `DEX` / `JNI`)**, **low-level stealth hooking** (`PTE` page-table switching, `Zygisk`, `LSPlant`, `Xposed`), **protocol / `JSVMP` / `OLLVM` deobfuscation**, and **AI-augmented reversing toolchains** (`MCP`).
 
 - **Security Instruction** — Security & Reverse Engineering Lecturer at **Kanxue Academy (Pediy)** *(2026–Present)*
-- **Industry Practice** — Reverse & Protocol Security Engineer *(2025–Present)*: mobile native signing & `Xposed` RPC pipelines, `Unicorn` emulation, and Web `JSVMP` algorithm recovery (`x-gnarly`)
-- **Independent Study & R&D** — Systems coursework for **CAS** graduate CS preparation & independent reverse engineering *(2023–2025: `URW` binary diffing & hook PoC, Godot 3 → 4 engine migration, security write-ups)*
+- **Industry Practice** — Mobile Security & Reverse Engineering Engineer *(2025–Present)*: commercial mobile/web risk-control SDK assessment, custom ARM64 VMP & Web `JSVMP` deobfuscation (`x-gnarly`), `Unicorn` emulation, and distributed `Xposed` RPC instrumentation harnesses
+- **Independent Research** — Independent Systems & Binary Security Researcher *(2023–2025)*: OS internals (Linux 0.12 kernel annotation & `x86` browser emulator), compiler/AST design, ELF-vs-PE binary diffing & `Detours` hook PoC (`URW`), and Godot 3 → 4 bytecode migration (`Door in the Woods`)
 - **Academic Background** — B.S. in **Mathematical Statistics** *(Pilot Program)*, School of Economics, **Xiamen University** *(2018–2023)*
 
 ---
@@ -42,7 +42,7 @@ Mobile security, reverse engineering & Rust/C++ systems engineer focused on **An
 
 #### Android Runtime, Kernel & Security
 
-- **[runidbg](https://github.com/tiwe0/runidbg)** · [VMP & 4-Gods Write-Up](https://ivory.cafe/posts/arm64-vmp-trace-analysis-oecsec-metasec) · [Anti-Fraud SDK Write-Up](https://ivory.cafe/posts/libcas-runidbg-ai-trace-reversing)  
+- **[runidbg](https://github.com/tiwe0/runidbg)** · [VMP & 4-Gods Write-Up (EN)](https://ivory.cafe/posts/arm64-vmp-trace-analysis-tiktok-4gods-en) · [Anti-Fraud SDK Write-Up (EN)](https://ivory.cafe/posts/dissecting-android-antifraud-sdk-runidbg-trace-en)  
   Pure-Rust Android ARM64 `.so` emulator, `runidbg-zygisk` on-device Unicorn/QBDI dual-backend hybrid tracer, distributed VMP lifter (`vm --merge-by-bcmem`), cross-trace verified decompiler (`decompile --verify-trace`), multi-trace protocol differ (`batch-diff`), and time-travel debugger — up to `480×` KVM/HVF speedup, `17.03M insns/s` `.rtrace`, 41-tool MCP server, and open-source TikTok Four-Gods simulation.
 
 - **[r0dump](https://github.com/tiwe0/r0dump)** · [r0dump.com](https://r0dump.com) · [Technical Note](https://ivory.cafe/posts/r0dump-fart-to-android-16)  
@@ -55,7 +55,7 @@ Mobile security, reverse engineering & Rust/C++ systems engineer focused on **An
   Android kernel page-level stealth hook lab on Pixel 7 — decomposing `PTE` transactions, shadow/original page views, `IABT`/`DABT` exception routing, page-identity checks, and clean teardown into verifiable states.
 
 - **Protocol & Web Deobfuscation**  
-  Pure-Python algorithm reconstruction of TikTok Web `x-gnarly` via AST transformations & `JSVMP` trace instrumentation; `Unicorn`-based native parameter emulation; Cronet & Protobuf traffic-capture modules; distributed `Xposed` collection (~90k records / 48h on 3 devices).
+  Pure-Python algorithm reconstruction of Web `x-gnarly` via AST transformations & `JSVMP` trace instrumentation; `Unicorn`-based native parameter emulation; Cronet & Protobuf traffic-inspection modules; distributed `Xposed` RPC testing & telemetry harnesses across physical Android device clusters.
 
 #### Systems, AI Tooling & Graphics
 
